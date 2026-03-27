@@ -1,0 +1,5 @@
+{
+  "name": "SecurePass - Advanced Password Generator",
+  "description": "A professional SaaS-style password and passphrase generator with real-time strength analysis, entropy calculation, and security insights.",
+  "requestFramePermissions": []
+}
